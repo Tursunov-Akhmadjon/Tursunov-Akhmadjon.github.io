@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Akhmadjon Tursunov, AI engineer</title>
+  <meta name="description" content="Akhmadjon Tursunov, AI engineer in Seoul: computer vision, LLM agents and RAG, vision-language models, data pipelines and deployment. Skills map, projects and research." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="alternate" hreflang="en" href="index.html" />
+  <link rel="alternate" hreflang="ko" href="ko/index.html" />
+  <link rel="alternate" hreflang="ru" href="ru/index.html" />
+  <link rel="alternate" hreflang="uz" href="uz/index.html" />
+  <link rel="stylesheet" href="style.css?v=19" />
+  <!-- motion layer (trial): remove this line and motion.js below to turn it off -->
+  <link rel="stylesheet" href="motion.css?v=1" />
+  <script>
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="name-link" href="#top">Akhmadjon Tursunov</a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="about.html">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="lang">
+        <button class="lang-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu" aria-label="Language: English"><svg class="ic-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg><span>EN</span><svg class="ic-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button>
+        <ul class="lang-menu" id="langMenu" hidden>
+          <li><a href="index.html" hreflang="en" lang="en" aria-current="page">English</a></li>
+          <li><a href="ko/index.html" hreflang="ko" lang="ko">한국어</a></li>
+          <li><a href="ru/index.html" hreflang="ru" lang="ru">Русский</a></li>
+          <li><a href="uz/index.html" hreflang="uz" lang="uz">O‘zbekcha</a></li>
+        </ul>
+      </div>
+      <button class="theme-btn" id="themeToggle" type="button">Dark</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Overview -->
+    <section class="band band-hero">
+      <div class="wrap hero">
+        <div>
+          <h1>Akhmadjon Tursunov</h1>
+          <p class="role">AI engineer in Seoul, South Korea</p>
+          <p class="intro">I build AI systems from start to finish: computer vision, LLM agents and RAG, and vision-language models. I like the parts that make a model trustworthy: clean data, retrieval from real sources and careful evaluation.</p>
+          <p>M.S. student in Applied AI at Sungkyunkwan University and researcher in the DMAI Lab. Looking for AI engineer roles in Korea or abroad.</p>
+          <p class="areas-row">
+            <a class="area-tag" style="--c:var(--cv)" href="#skills" data-area-link="cv">Computer vision</a>
+            <a class="area-tag" style="--c:var(--llm)" href="#skills" data-area-link="llm">LLMs and RAG</a>
+            <a class="area-tag" style="--c:var(--agents)" href="#skills" data-area-link="agents">AI agents</a>
+            <a class="area-tag" style="--c:var(--vlm)" href="#skills" data-area-link="vlm">Vision-language models</a>
+            <a class="area-tag" style="--c:var(--data)" href="#skills" data-area-link="data">Data engineering</a>
+            <a class="area-tag" style="--c:var(--mlops)" href="#skills" data-area-link="mlops">Deployment</a>
+          </p>
+          <div class="actions">
+            <a class="btn btn-cta" href="mailto:akhmadjon.tursunov1@gmail.com">Email me</a>
+            <a href="Akhmadjon_Tursunov_CV.pdf" download="Akhmadjon_Tursunov_CV.pdf">Download CV (PDF)</a>
+            <a href="https://github.com/Tursunov-Akhmadjon" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/tursunov-akhmadjon/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+        <figure class="photo">
+          <img src="photo1.webp" alt="Portrait of Akhmadjon Tursunov" width="1160" height="1160" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- Skills: list and map are built in script.js (AREAS, SKILLS, PROJECTS) -->
+    <section class="band band-skills" id="skills">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow">Technical skills</p>
+          <h2>What I know, and where I used it</h2>
+          <p class="lede">Two views of the same skills: a list grouped by area, and a map that links every skill to the projects, papers and work where I used it. Select an area or a skill to see where I used it and what I used it with.</p>
+        </div>
+        <div class="sk-layout">
+          <dl class="sk-list" id="skList"></dl>
+          <div class="sk-map">
+            <div class="sk-map-head"><h3>Skill map</h3><p>Select a skill to see the projects behind it</p></div>
+            <div class="sk-svg-wrap"><svg id="skSvg" viewBox="0 0 1100 960" role="group" aria-label="Map of skills grouped by area"></svg></div>
+            <div class="sk-panel" id="skPanel" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="band band-projects" id="projects">
+      <div class="wrap section">
+      <h2>Projects</h2>
+      <div class="body">
+        <article class="entry p-menu">
+          <h3>Campus Menu Agent</h3>
+          <p class="kind">LLM agent and data pipeline. Course project (HAI5016), spring 2026.</p>
+          <p>Fifteen Seoul universities publish their cafeteria menus on fifteen differently built Korean web pages. This pipeline collects them every morning, turns them into one clean table, and lets you ask in English what's for lunch.</p>
+          <figure class="flow"><svg viewBox="0 0 720 112" role="img" aria-label="How the menu pipeline runs each morning. The highlighted step is where the LLM does its work."><rect class="bx" x="1" y="12" width="126" height="88" rx="5"/><text class="t1" x="12" y="42">15 menu pages</text><text class="t2" x="12" y="64">Korean HTML,</text><text class="t2" x="12" y="81">15 different layouts</text><path class="ar" d="M130 56.0H140"/><path class="ah" d="M139 52.0L145 56.0L139 60.0z"/><rect class="bx" x="149" y="12" width="126" height="88" rx="5"/><text class="t1" x="160" y="42">Daily snapshot</text><text class="t2" x="160" y="64">07:00 on GitHub</text><text class="t2" x="160" y="81">Actions, SHA-256</text><path class="ar" d="M278 56.0H288"/><path class="ah" d="M287 52.0L293 56.0L287 60.0z"/><rect class="bx key" x="297" y="12" width="126" height="88" rx="5"/><text class="t1" x="308" y="42">LLM extraction</text><text class="t2" x="308" y="64">GPT-5 mini fills</text><text class="t2" x="308" y="81">a strict JSON schema</text><path class="ar" d="M426 56.0H436"/><path class="ah" d="M435 52.0L441 56.0L435 60.0z"/><rect class="bx" x="445" y="12" width="126" height="88" rx="5"/><text class="t1" x="456" y="42">Supabase</text><text class="t2" x="456" y="64">one clean table,</text><text class="t2" x="456" y="81">291 valid rows</text><path class="ar" d="M574 56.0H584"/><path class="ah" d="M583 52.0L589 56.0L583 60.0z"/><rect class="bx" x="593" y="12" width="126" height="88" rx="5"/><text class="t1" x="604" y="42">LangChain agent</text><text class="t2" x="604" y="64">answers in English,</text><text class="t2" x="604" y="81">can email the menu</text></svg><figcaption>How the menu pipeline runs each morning. The highlighted step is where the LLM does its work.</figcaption></figure>
+          <ul>
+            <li><b>Collecting.</b> A GitHub Actions job saves each page at 07:00 Seoul time. A SHA-256 hash records whether the menu changed since the last snapshot, and a site that times out is marked invalid so it can't break the run.</li>
+            <li><b>Extracting.</b> GPT-5 mini on Azure fills a strict JSON schema for every dish: name, price in won, serving time, a confidence score, and the source text it came from, so any row can be checked. A per-site CSS selector cuts each page down to the menu before the model sees it.</li>
+            <li><b>The tricky part.</b> Korean set meals list rice, soup and kimchi under every main dish, and a model will happily turn each one into its own meal. The parser tags those side-dish blocks in the HTML first, and the prompt tells the model never to extract from them.</li>
+            <li><b>Asking.</b> A LangChain agent answers from the database, converts prices with a daily exchange-rate table, and can email the answer.</li>
+          </ul>
+          <p>One run on 9 June 2026 extracted 294 menu items from 15 universities. 291 passed validation.</p>
+          <p class="stack"><b>Built with</b> Python, LangChain, Azure OpenAI, Supabase (PostgreSQL), BeautifulSoup, GitHub Actions, LangSmith</p>
+          <div class="links"><a href="https://github.com/akhmadjon-tech/hai5016-project" target="_blank" rel="noopener">Code on GitHub</a></div>
+        </article>
+
+        <article class="entry p-voice">
+          <h3>Uzbek Voice Assistant</h3>
+          <p class="kind">Retrieval-augmented generation and speech. Built for ATMU, a university in Qarshi, Uzbekistan, 2025.</p>
+          <p>You ask a question about the university out loud in Uzbek, and it answers out loud in Uzbek, from the university's own information. Uzbek has far less training data than English or Korean, so the language model was the easy part. Speech took most of the work.</p>
+          <figure class="flow"><svg viewBox="0 0 720 112" role="img" aria-label="From a spoken question to a spoken answer. The highlighted step is what made Uzbek speech work."><rect class="bx" x="1" y="12" width="126" height="88" rx="5"/><text class="t1" x="12" y="42">Spoken question</text><text class="t2" x="12" y="64">Uzbek, through the</text><text class="t2" x="12" y="81">Web Speech API</text><path class="ar" d="M130 56.0H140"/><path class="ah" d="M139 52.0L145 56.0L139 60.0z"/><rect class="bx" x="149" y="12" width="126" height="88" rx="5"/><text class="t1" x="160" y="42">Retrieval</text><text class="t2" x="160" y="64">OpenAI embeddings</text><text class="t2" x="160" y="81">over university docs</text><path class="ar" d="M278 56.0H288"/><path class="ah" d="M287 52.0L293 56.0L287 60.0z"/><rect class="bx" x="297" y="12" width="126" height="88" rx="5"/><text class="t1" x="308" y="42">Answer</text><text class="t2" x="308" y="64">GPT-4o-mini</text><text class="t2" x="308" y="81">or Gemini</text><path class="ar" d="M426 56.0H436"/><path class="ah" d="M435 52.0L441 56.0L435 60.0z"/><rect class="bx key" x="445" y="12" width="126" height="88" rx="5"/><text class="t1" x="456" y="42">Transliteration</text><text class="t2" x="456" y="64">Latin to Cyrillic,</text><text class="t2" x="456" y="81">follow-ups removed</text><path class="ar" d="M574 56.0H584"/><path class="ah" d="M583 52.0L589 56.0L583 60.0z"/><rect class="bx" x="593" y="12" width="126" height="88" rx="5"/><text class="t1" x="604" y="42">Speech</text><text class="t2" x="604" y="64">MMS-TTS or</text><text class="t2" x="604" y="81">OpenAI voice</text></svg><figcaption>From a spoken question to a spoken answer. The highlighted step is what made Uzbek speech work.</figcaption></figure>
+          <ul>
+            <li><b>Two scripts.</b> Meta's MMS-TTS Uzbek voice reads Cyrillic, but the model writes its answers in Latin script. A transliteration step sits between them.</li>
+            <li><b>Fitting a small server.</b> The local voice model needed about 300 MB of memory. The second version swaps it for OpenAI's speech API, which takes about 5 MB, and drops PyTorch from the dependencies.</li>
+            <li><b>Sounding natural.</b> Answers kept ending with "Boshqa savolingiz bormi?" ("Any other questions?"). That's fine on screen and tiring out loud, so a filter removes follow-up questions before speech, and the audio stops as soon as the user starts talking or typing.</li>
+            <li><b>Answering from sources.</b> Questions are matched to the knowledge base with OpenAI embeddings. If retrieval fails, the model gets the full text rather than nothing. GPT-4o-mini or Gemini can be switched with one setting, and repeated answers come from a cache.</li>
+          </ul>
+          <p class="stack"><b>Built with</b> Python, FastAPI, OpenAI, Gemini, MMS-TTS, Web Speech API, Docker</p>
+          <!-- After renaming the GitHub repo, update this link. -->
+          <div class="links"><a href="https://github.com/Tursunov-Akhmadjon/ATMU-AI" target="_blank" rel="noopener">Code on GitHub</a></div>
+        </article>
+
+        <div class="earlier">
+          <h3>Earlier work</h3>
+          <p>Before the M.S. I learned on small projects:
+            <a href="https://github.com/Tursunov-Akhmadjon/Computer_Vision_learning" target="_blank" rel="noopener">computer-vision experiments</a> with YOLOv8 and MediaPipe (pose tracking on football footage, face blurring on a live webcam),
+            <a href="https://github.com/Tursunov-Akhmadjon/FitnessAI" target="_blank" rel="noopener">a Streamlit app</a> that chains two models to predict sleep and then calorie needs,
+            <a href="https://github.com/Tursunov-Akhmadjon/New-setup" target="_blank" rel="noopener">a Flask regression service</a> set up for AWS, and
+            <a href="https://github.com/Tursunov-Akhmadjon/ML-Learning" target="_blank" rel="noopener">16 classical machine-learning projects</a>.</p>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- Research -->
+    <section class="band band-research" id="research">
+      <div class="wrap section">
+      <h2>Research</h2>
+      <div class="body">
+        <article class="entry paper-entry">
+          <div>
+            <h3>MedPruneVLM: Anatomy-Aware Hallucination Reduction for Medical Large Vision-Language Models</h3>
+            <p class="authors"><b>Akhmadjon Tursunov</b>, Sheraz Babar, Hayoung Oh, Farman Ali</p>
+            <p class="venue">18th Asian Conference on Computer Vision (ACCV 2026). First author, accepted.</p>
+            <p>Medical vision-language models such as LLaVA-1.5-7B are slow, and they agree too easily: ask whether a finding is in a radiology image and the answer leans towards "yes", whether it is there or not. The usual speed fix, pruning visual tokens, makes this worse, because general pruning throws away the small regions a diagnosis depends on. MedPruneVLM fixes both at once.</p>
+            <dl class="contrib">
+              <div><dt>CAFP</dt><dd>Prunes 70% of the 576 visual tokens at inference, but never the ones that cover anatomy, which it finds with SAM-Med2D segmentation.</dd></div>
+              <div><dt>HAFCT</dt><dd>4-bit QLoRA fine-tuning with a loss that penalises hallucinated tokens and false "yes" answers.</dd></div>
+              <div><dt>POPE-Med</dt><dd>A new benchmark of 953 questions from VQA-RAD and SLAKE. 347 of them ask about something that appears in a different patient's image, which catches models that carry findings over from one image to the next.</dd></div>
+            </dl>
+            <table class="results">
+              <caption>Results against LLaVA-1.5-7B</caption>
+              <thead><tr><th scope="col">Metric</th><th scope="col">Baseline</th><th scope="col">MedPruneVLM</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">POPE-Med F1</th><td>32.8%</td><td>82.8%</td></tr>
+                <tr><th scope="row">Hallucination bias</th><td>83.6%</td><td>22.0%</td></tr>
+                <tr><th scope="row">Latency</th><td>576 visual tokens</td><td>32% lower with 173 tokens (30%)</td></tr>
+              </tbody>
+            </table>
+            <div class="links">
+              <a href="https://github.com/Tursunov-Akhmadjon/MedPruneVLM" target="_blank" rel="noopener">Code on GitHub</a>
+              <span class="muted">Paper PDF coming soon</span>
+            </div>
+          </div>
+          <figure class="figure" id="figure">
+            <img src="https://github.com/Tursunov-Akhmadjon/MedPruneVLM/raw/HEAD/assets/framework.png"
+                 alt="MedPruneVLM framework diagram" loading="lazy" onerror="this.closest('figure').classList.add('missing')" />
+            <figcaption>Framework overview. Select to enlarge.</figcaption>
+          </figure>
+        </article>
+
+        <article class="entry">
+          <h3>Large language models and multimodal AI for mental health: a systematic review of early diagnosis and monitoring</h3>
+          <p class="authors">Fatma Eid, Shehzad Ali, Bobonazar Vokhobov, <b>Akhmadjon Tursunov</b>, Zubayda Temirova, Hanghao Yu, Farman Ali, Daehan Kwak</p>
+          <p class="venue">Artificial Intelligence Review, vol. 59, article 268 (2026). Co-author, open access.</p>
+          <p>A review of how LLMs and multimodal models combine text, speech, brain imaging and physiological signals to spot mental-health conditions early, and where they still fail: hallucination, bias and privacy.</p>
+          <div class="links"><a href="https://link.springer.com/article/10.1007/s10462-026-11649-9" target="_blank" rel="noopener">Read the paper</a></div>
+        </article>
+      </div>
+      </div>
+    </section>
+
+    <!-- Experience and education -->
+    <section class="band band-experience" id="experience">
+      <div class="wrap section">
+      <h2>Experience and education</h2>
+      <div class="body">
+        <ol class="timeline">
+          <li>
+            <time>Mar 2025 to now</time>
+            <div>
+              <h3>Graduate student researcher</h3>
+              <p class="org">DMAI Lab, Sungkyunkwan University (SKKU), Seoul</p>
+              <p>Medical vision-language models, object detection and deep learning, supervised by Prof. Farman Ali.</p>
+            </div>
+          </li>
+          <li>
+            <time>Mar 2025 to now</time>
+            <div>
+              <h3>M.S. in Applied Artificial Intelligence</h3>
+              <p class="org">Sungkyunkwan University (SKKU), Seoul</p>
+            </div>
+          </li>
+          <li>
+            <time>2023 to 2024</time>
+            <div>
+              <h3>Part-time developer, flight simulator</h3>
+              <p class="org">Training simulator for an aviation school, built in Unreal Engine</p>
+              <p>Built the simulator's NPCs, including their behaviour logic, physics and textures, and implemented its AI features.</p>
+            </div>
+          </li>
+          <li>
+            <time>Sep 2020 to Jul 2024</time>
+            <div>
+              <h3>B.S. in Information Security</h3>
+              <p class="org">Tashkent University of Information Technologies (TUIT), Uzbekistan</p>
+              <p>Started machine learning in my second year, next to the degree.</p>
+            </div>
+          </li>
+        </ol>
+        <p class="next">More background and languages are on the <a href="about.html">About page</a>.</p>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="band band-contact foot" id="contact">
+    <div class="wrap foot-grid">
+      <h2>Contact</h2>
+      <div>
+        <p>I'm looking for AI engineer roles in Korea or abroad: on-site, hybrid or remote. Email is the fastest way to reach me.</p>
+        <div class="email-row">
+          <a class="email" href="mailto:akhmadjon.tursunov1@gmail.com">akhmadjon.tursunov1@gmail.com</a>
+          <button class="copy-btn" id="copyEmail" type="button" data-email="akhmadjon.tursunov1@gmail.com">Copy</button>
+        </div>
+        <div class="links">
+          <a href="https://www.linkedin.com/in/tursunov-akhmadjon/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/Tursunov-Akhmadjon" target="_blank" rel="noopener">GitHub</a>
+          <a href="Akhmadjon_Tursunov_CV.pdf" download="Akhmadjon_Tursunov_CV.pdf">Download CV (PDF)</a>
+        </div>
+        <p class="small">&copy; <span id="year">2026</span> Akhmadjon Tursunov</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="lightbox" id="lightbox" hidden><img alt="MedPruneVLM framework diagram, enlarged" /></div>
+
+  <script src="script.js?v=19"></script>
+  <script src="motion.js?v=1"></script>
+</body>
+</html>

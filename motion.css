@@ -1,0 +1,86 @@
+/* =====================================================================
+   Motion layer (trial). Everything animated lives in this file and in
+   motion.js. To remove it, delete the two lines that load them in each
+   page (motion.css and motion.js); the site then looks exactly as before.
+   All of it is skipped for visitors who ask for reduced motion.
+   ===================================================================== */
+
+@media (prefers-reduced-motion: no-preference) {
+
+  /* ---- Sticky header that gains a soft shadow once you scroll ---- */
+  @media (min-width: 761px) {
+    html { scroll-padding-top: 84px; }
+    .top {
+      position: sticky; top: 0; z-index: 30;
+      background: color-mix(in srgb, var(--paper) 90%, transparent);
+      -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px);
+      transition: box-shadow .25s ease;
+    }
+    .top.scrolled { box-shadow: 0 6px 24px rgba(15, 42, 82, .10); }
+  }
+
+  /* Reading progress: a thin orange line under the header */
+  .progress {
+    position: absolute; left: 0; bottom: -1px; height: 2px; width: 100%;
+    background: var(--orange); transform-origin: 0 50%; transform: scaleX(0); pointer-events: none;
+  }
+  .top { position: relative; }
+  @media (min-width: 761px) { .top { position: sticky; } }
+
+  /* Current section in the nav: the orange underline slides in */
+  .nav a { position: relative; border-bottom-color: transparent !important; }
+  .nav a::after {
+    content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; border-radius: 2px;
+    background: var(--orange); transform: scaleX(0); transition: transform .3s ease;
+  }
+  .nav a:hover::after, .nav a.active::after { transform: scaleX(1); }
+  .nav a.active { color: var(--navy); }
+
+  /* ---- Overview: plays once on load ---- */
+  @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+  @keyframes pop  { from { opacity: 0; transform: scale(.94); } to { opacity: 1; transform: none; } }
+  .hero > div > * { animation: rise .7s cubic-bezier(.2, .7, .2, 1) both; }
+  .hero > div > :nth-child(1) { animation-delay: .05s; }
+  .hero > div > :nth-child(2) { animation-delay: .15s; }
+  .hero > div > :nth-child(3) { animation-delay: .25s; }
+  .hero > div > :nth-child(4) { animation-delay: .32s; }
+  .hero > div > :nth-child(5) { animation-delay: .40s; }
+  .hero > div > :nth-child(6) { animation-delay: .48s; }
+  .photo { animation: pop .9s cubic-bezier(.2, .7, .2, 1) .2s both; }
+  .page-head > * { animation: rise .7s cubic-bezier(.2, .7, .2, 1) both; }
+
+  /* ---- Sections: content rises into place as it scrolls into view ---- */
+  .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1); transition-delay: var(--rd, 0s); }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* Section headings: the orange bar grows in */
+  .section > h2::before, .foot h2::before { transform-origin: 0 50%; transition: transform .6s cubic-bezier(.2, .7, .2, 1) .15s; }
+  .section > h2.reveal:not(.in)::before, .foot h2.reveal:not(.in)::before { transform: scaleX(0); }
+
+  /* Project pipelines: steps appear left to right, then the key step glows once */
+  .flow.reveal svg > * { opacity: 0; transition: opacity .45s ease; transition-delay: var(--fd, 0s); }
+  .flow.reveal.in svg > * { opacity: 1; }
+  @keyframes glow { 0%, 100% { stroke-width: 2; } 50% { stroke-width: 5; } }
+  .flow.reveal.in .bx.key { animation: glow 1.2s ease 1.1s 1; }
+
+  /* ---- Small hover feedback ---- */
+  .btn, .area-tag, .lang-btn, .copy-btn { transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease, border-color .18s ease, color .18s ease; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(15, 42, 82, .18); }
+  .btn-cta:hover { box-shadow: 0 8px 20px rgba(212, 80, 14, .30); }
+  .area-tag:hover { transform: translateY(-2px); }
+  .sk-list > div { transition: border-color .2s, box-shadow .2s, transform .2s; }
+  .sk-list > div:hover { transform: translateX(3px); }
+  .sk-item { transition: background-color .15s, color .15s, transform .15s; }
+  .sk-item:hover { transform: translateY(-1px); }
+  .photo img { transition: transform .5s cubic-bezier(.2, .7, .2, 1), box-shadow .5s; }
+  .photo img:hover { transform: scale(1.03) rotate(-1deg); }
+  .entry h3, .timeline h3 { transition: color .2s; }
+  .entry:hover h3, .timeline li:hover h3 { color: var(--orange-ink); }
+
+  /* Language menu opens with a short drop */
+  @keyframes drop { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+  .lang-menu:not([hidden]) { animation: drop .18s ease-out; }
+
+  /* Theme switch fades colours instead of snapping */
+  html.theme-fade, html.theme-fade * { transition: background-color .35s ease, color .35s ease, border-color .35s ease, fill .35s ease !important; }
+}

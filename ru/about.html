@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Обо мне | Akhmadjon Tursunov</title>
+  <meta name="description" content="Об Ахмаджоне Турсунове: от информационной безопасности в Ташкенте до медицинских визуально-языковых моделей в SKKU." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="alternate" hreflang="en" href="../about.html" />
+  <link rel="alternate" hreflang="ko" href="../ko/about.html" />
+  <link rel="alternate" hreflang="ru" href="about.html" />
+  <link rel="alternate" hreflang="uz" href="../uz/about.html" />
+  <link rel="stylesheet" href="../style.css?v=19" />
+  <!-- motion layer (trial): remove this line and motion.js below to turn it off -->
+  <link rel="stylesheet" href="../motion.css?v=1" />
+  <script>
+    try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="name-link" href="index.html">Akhmadjon Tursunov</a>
+      <nav class="nav" aria-label="Сайт">
+        <a href="index.html#skills">Навыки</a>
+        <a href="index.html#projects">Проекты</a>
+        <a href="index.html#research">Исследования</a>
+        <a href="index.html#experience">Опыт</a>
+        <a href="about.html" aria-current="page">Обо мне</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <div class="lang">
+        <button class="lang-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu" aria-label="Язык: Русский"><svg class="ic-globe" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg><span>RU</span><svg class="ic-chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button>
+        <ul class="lang-menu" id="langMenu" hidden>
+          <li><a href="../about.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../ko/about.html" hreflang="ko" lang="ko">한국어</a></li>
+          <li><a href="about.html" hreflang="ru" lang="ru" aria-current="page">Русский</a></li>
+          <li><a href="../uz/about.html" hreflang="uz" lang="uz">O‘zbekcha</a></li>
+        </ul>
+      </div>
+      <button class="theme-btn" id="themeToggle" type="button">Тёмная</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="page-head">
+      <h1>Обо мне</h1>
+      <p class="kind">AI-инженер, Сеул, Южная Корея</p>
+      <div class="bio">
+        <p>Я из Узбекистана. Учился на информационной безопасности в ТУИТ в Ташкенте, а со второго курса параллельно занялся машинным обучением: регрессия, деревья решений, бустинг, конструирование признаков. В 2023–2024 годах я также работал на частичной занятости над авиасимулятором для лётной школы на Unreal Engine и отвечал за NPC (логику, физику и текстуры) и AI-функции. К выпуску у меня было 16 проектов на GitHub и понимание, что я хочу работать именно с моделями.</p>
+        <p>В 2025 году я переехал в Сеул на магистратуру по прикладному искусственному интеллекту в Университете Сонгюнгван и пришёл в лабораторию DMAI к профессору Фарману Али. Основная работа там стала моей первой статьёй, MedPruneVLM (ACCV 2026). Медицинские визуально-языковые модели склонны отвечать «да» на находки, которых нет на снимке, и при этом работают медленно. Я сделал такую модель честнее и быстрее одновременно: на нашем бенчмарке F1 вырос с 32,8% до 82,8%, а задержка снизилась на 32%.</p>
+        <p>Вне лаборатории я делаю LLM-приложения, и мне нравятся те их части, от которых зависит, можно ли им доверять: превратить грязные данные в чистые таблицы, найти через поиск правильный источник, сделать API, который не падает на маленьком сервере. Одно из них говорит по-узбекски, а для узбекского языка обучающих данных гораздо меньше, чем для английского или корейского. Научить его естественно звучать вслух оказалось сложнее, чем научить правильно отвечать.</p>
+        <p>Ищу работу AI-инженером в Корее или за рубежом: в офисе, гибридно или удалённо. Быстрее всего со мной связаться по <a href="mailto:akhmadjon.tursunov1@gmail.com">почте</a>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Опыт</h2>
+      <div class="body">
+        <ol class="timeline">
+          <li>
+            <time>Март 2025 — сейчас</time>
+            <div>
+              <h3>Исследователь-магистрант</h3>
+              <p class="org">Лаборатория интеллектуального анализа данных и ИИ (DMAI Lab), Университет Сонгюнгван, Сеул</p>
+              <ul>
+                <li>Первый автор статьи <a href="index.html#research"><i>MedPruneVLM</i></a>, принятой на ACCV 2026: прунинг визуальных токенов с учётом анатомии и QLoRA-дообучение против галлюцинаций для LLaVA-1.5-7B, а также новый медицинский бенчмарк галлюцинаций POPE-Med.</li>
+                <li>Соавтор систематического обзора о LLM и мультимодальном ИИ для ранней диагностики психических расстройств, опубликованного в <i>Artificial Intelligence Review</i> (2026).</li>
+                <li>Исследования в области детекции объектов и глубокого обучения.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <time>2023 — 2024</time>
+            <div>
+              <h3>Разработчик (частичная занятость), авиасимулятор</h3>
+              <p class="org">Тренажёр для авиационной школы на Unreal Engine</p>
+              <ul>
+                <li>Разработал неигровых персонажей (NPC): логику поведения, физику и текстуры.</li>
+                <li>Реализовал AI-функции симулятора.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Образование</h2>
+      <div class="body">
+        <ol class="timeline">
+          <li>
+            <time>Март 2025 — сейчас</time>
+            <div>
+              <h3>Магистратура, прикладной искусственный интеллект</h3>
+              <p class="org">Университет Сонгюнгван (SKKU), Сеул</p>
+            </div>
+          </li>
+          <li>
+            <time>Сентябрь 2020 — июль 2024</time>
+            <div>
+              <h3>Бакалавр, информационная безопасность</h3>
+              <p class="org">Ташкентский университет информационных технологий имени Мухаммада аль-Хорезми (ТУИТ), Узбекистан</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Языки</h2>
+      <div class="body">
+        <dl class="also" style="margin-top:0">
+          <div><dt>Узбекский</dt><dd>Родной</dd></div>
+          <div><dt>Английский</dt><dd>Рабочий уровень</dd></div>
+          <div><dt>Русский</dt><dd>Рабочий уровень</dd></div>
+          <div><dt>Корейский</dt><dd>Начальный</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot" id="contact">
+    <div class="wrap foot-grid">
+      <h2>Контакты</h2>
+      <div>
+        <p>Ищу работу AI-инженером в Корее или за рубежом: в офисе, гибридно или удалённо. Быстрее всего со мной связаться по почте.</p>
+        <div class="email-row">
+          <a class="email" href="mailto:akhmadjon.tursunov1@gmail.com">akhmadjon.tursunov1@gmail.com</a>
+          <button class="copy-btn" id="copyEmail" type="button" data-email="akhmadjon.tursunov1@gmail.com">Копировать</button>
+        </div>
+        <div class="links">
+          <a href="https://www.linkedin.com/in/tursunov-akhmadjon/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/Tursunov-Akhmadjon" target="_blank" rel="noopener">GitHub</a>
+          <a href="../Akhmadjon_Tursunov_CV.pdf" download="Akhmadjon_Tursunov_CV.pdf">Скачать резюме (PDF, англ.)</a>
+        </div>
+        <p class="small">&copy; <span id="year">2026</span> Akhmadjon Tursunov</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="../script.js?v=19"></script>
+  <script src="../motion.js?v=1"></script>
+</body>
+</html>
